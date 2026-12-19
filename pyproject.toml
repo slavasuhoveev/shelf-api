@@ -40,7 +40,7 @@ sqlalchemy = "^2.0.41"
 asyncpg = "^0.30.0"
 pydantic = "^2.11.5"
 alembic = "^1.16.1"
-python-dotenv = "^1.1.0"
+python-dotenv = "^1.2.2"
 httpx = "^0.28.1"
 pydantic-settings = "^2.13.1"
 python-jose = { extras = ["cryptography"], version = "^3.5.0" }
